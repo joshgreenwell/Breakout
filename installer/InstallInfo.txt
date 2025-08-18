@@ -1,0 +1,29 @@
+BREAKOUT - Classic Arcade Game
+================================
+
+Welcome to the Breakout installer!
+
+This will install Breakout, a modern remake of the classic 1976 arcade game.
+
+WHAT'S INCLUDED:
+----------------
+• Full game with 5 levels
+• 6 unique power-ups
+• Background music and sound effects  
+• High-quality graphics
+• Automatic updates support
+
+SYSTEM REQUIREMENTS:
+-------------------
+• Windows 10 64-bit or later
+• DirectX 12 or Vulkan compatible graphics
+• 100 MB free disk space
+• 2 GB RAM
+
+The installer will:
+1. Install the game to your Program Files folder
+2. Create Start Menu shortcuts
+3. Optionally create a Desktop shortcut
+4. Register the uninstaller
+
+Press Next to continue...

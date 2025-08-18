@@ -1,0 +1,50 @@
+[package]
+name = "breakout"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name"]
+description = "A classic Breakout arcade game implementation in Rust"
+license = "MIT"
+repository = "https://github.com/yourusername/breakout"
+keywords = ["game", "breakout", "arcade", "rust"]
+categories = ["games"]
+
+[dependencies]
+bevy = "0.14"
+rand = "0.8"
+
+[build-dependencies]
+winres = "0.1"
+
+[dev-dependencies]
+# Additional dependencies for testing
+# criterion = "0.5"  # Benchmarking
+
+# Optimized for faster compilation, not maximum performance
+# LTO disabled to prevent build hangs on Windows
+[profile.release]
+opt-level = 2
+lto = false
+codegen-units = 16
+strip = true
+
+[profile.dev]
+opt-level = 0
+
+[[bin]]
+name = "breakout"
+path = "src/main.rs"
+
+# Windows-specific settings to hide console
+[package.metadata.winres]
+ProductName = "Breakout"
+CompanyName = "The Mindful Pug"
+FileDescription = "Classic Breakout Arcade Game"
+FileVersion = "1.0.0"
+ProductVersion = "1.0.0"
+LegalCopyright = "Copyright © 2025 The Mindful Pug"
+OriginalFilename = "breakout.exe"
+
+[lib]
+name = "breakout"
+path = "src/lib.rs"
